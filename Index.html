@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Football Hub</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#006400;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#111;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.hero{
+    background:url('https://images.unsplash.com/photo-1547347298-4074fc3086f0?w=1200') center/cover;
+    height:400px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-shadow:2px 2px 5px black;
+    font-size:40px;
+    font-weight:bold;
+}
+
+.container{
+    width:90%;
+    margin:30px auto;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,.2);
+}
+
+.card h3{
+    color:#006400;
+    margin-bottom:10px;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>⚽ Football Hub</h1>
+    <p>Your Home of Football News & Live Scores</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">News</a>
+    <a href="#">Fixtures</a>
+    <a href="#">Results</a>
+    <a href="#">Teams</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+    Welcome to Football Hub
+</div>
+
+<div class="container">
+
+<h2>Latest Football News</h2>
+<br>
+
+<div class="cards">
+
+<div class="card">
+<h3>Premier League</h3>
+<p>Catch up with the latest Premier League matches, goals and standings.</p>
+</div>
+
+<div class="card">
+<h3>Champions League</h3>
+<p>Follow Europe's biggest football competition with live updates.</p>
+</div>
+
+<div class="card">
+<h3>Transfer News</h3>
+<p>Stay informed on the latest player transfers and club rumors.</p>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+<p>&copy; 2026 Football Hub. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
